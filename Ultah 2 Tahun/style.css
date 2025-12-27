@@ -1,0 +1,149 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #fff0f3;
+  text-align: center;
+}
+
+/* CENTER (HALAMAN AWAL) */
+.center {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+  z-index: 30; /* PENTING: supaya kado bisa diklik */
+}
+
+/* KADO */
+#gift {
+  position: relative;
+  z-index: 40;
+  cursor: pointer;
+}
+
+.gift-img {
+  width: 200px;
+  cursor: pointer;
+  animation: bounce 1.5s infinite;
+}
+
+@keyframes bounce {
+  50% { transform: translateY(-10px); }
+}
+
+/* BUTTON UMUM */
+button {
+  margin-top: 20px;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 20px;
+  background: #ff6f91;
+  color: white;
+  cursor: pointer;
+}
+
+/* HIDDEN */
+.hidden {
+  display: none;
+}
+
+/* GALLERY GRID (KALAU DIPAKAI) */
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px,1fr));
+  gap: 20px;
+  padding: 30px;
+}
+
+.card {
+  background: white;
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.15);
+}
+
+.card img {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+}
+
+.card p {
+  padding: 10px;
+}
+
+/* SLIDER */
+.slider {
+  width: 90%;
+  max-width: 400px;
+  margin: 30px auto;
+  overflow: hidden;
+  position: relative;
+  z-index: 5;
+  touch-action: pan-y;
+}
+
+.slides {
+  display: flex;
+  transition: transform 0.9s ease;
+}
+
+.slide {
+  min-width: 100%;
+  text-align: center;
+}
+
+.slide img {
+  max-width: 100%;
+  max-height: 300px;
+  object-fit: contain;
+}
+
+.slide p {
+  margin-top: 10px;
+}
+
+/* ENDING */
+.ending {
+  text-align: center;
+  margin: 40px auto;
+  position: relative;
+  z-index: 20;
+}
+
+.ending button {
+  position: relative;
+  z-index: 21;
+}
+
+#endingText {
+  margin-top: 25px;
+  font-size: 17px;
+  line-height: 1.8;
+  opacity: 0;
+  animation: fadeIn 2s forwards;
+}
+
+@keyframes fadeIn {
+  to {
+    opacity: 1;
+  }
+}
+
+.ending-slide {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 300px;
+  background: linear-gradient(135deg, #ff9a9e, #fad0c4);
+}
+
+.ending-text {
+  padding: 30px;
+  color: white;
+  font-size: 15px;
+  line-height: 1.8;
+}
+
